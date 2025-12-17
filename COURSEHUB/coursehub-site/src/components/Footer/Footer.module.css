@@ -1,0 +1,147 @@
+.footerWrapper {
+  background-color: #111; /* Dark footer background from screenshot */
+  color: white;
+  position: relative;
+}
+
+/* Newsletter Section */
+.newsletter {
+  background: var(--color-purple);
+  padding: 60px 0;
+  border-radius: 0 0 50px 50px; /* Slight curve to match the wave style */
+}
+
+.newsletter .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.newsLeft {
+  text-align: left;
+}
+.newsLeft h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+.newsLeft p {
+  opacity: 0.9;
+}
+
+.inputArea {
+  display: flex;
+  background: white;
+  padding: 8px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 450px;
+}
+
+.inputArea input {
+  flex: 1;
+  border: none;
+  padding: 10px 15px;
+  outline: none;
+}
+
+.inputArea button {
+  background: #000;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Main Footer Content */
+.mainFooter {
+  padding: 80px 0 50px;
+}
+
+.mainFooter .container {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  gap: 60px;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: left;
+}
+
+.logo {
+  color: var(--color-secondary); /* Yellow logo text */
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brandCol p {
+  color: #aaa;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.socials {
+  display: flex;
+  gap: 15px;
+}
+.socials span {
+  width: 35px;
+  height: 35px;
+  background: #222;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.linksCol h4,
+.galleryCol h4 {
+  font-size: 20px;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.linksCol ul {
+  list-style: none;
+  padding: 0;
+}
+.linksCol li {
+  color: #aaa;
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.linksCol li:hover {
+  color: var(--color-secondary);
+  padding-left: 5px;
+}
+
+/* Gallery Grid */
+.galleryGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.thumb {
+  aspect-ratio: 1;
+  background: #333;
+  border-radius: 8px;
+}
+
+.copyright {
+  border-top: 1px solid #222;
+  padding: 25px 0;
+  font-size: 14px;
+  color: #777;
+}

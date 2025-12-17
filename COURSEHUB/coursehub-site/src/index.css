@@ -1,0 +1,28 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #fff;
+}
+
+:root {
+  --color-navy: #1d293f;
+  --color-purple: #6b5ae0;
+  --color-yellow: #ffc221;
+  --color-text-main: #1d293f;
+  --color-text-muted: #5e6675;
+  --max-width: 1200px;
+  --color-primary: #7e57c2;
+  --color-secondary: #ffc107;
+  --color-text-dark: #333;
+  --color-text-light: #fff;
+  --color-bg-light: #f9f9f9;
+  --max-width: 1200px;
+  --padding-section: 60px 0;
+  --font-family-primary: "Roboto", sans-serif;
+}

@@ -1,0 +1,56 @@
+.categoriesSection {
+  padding: 80px 0;
+  background-color: #fff;
+  text-align: center;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.sectionTitle {
+  font-size: 36px;
+  color: var(--color-navy);
+  margin-bottom: 50px;
+  font-weight: 800;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.catCard {
+  display: flex;
+  align-items: center;
+  padding: 25px;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.catCard:hover {
+  transform: translateY(-5px);
+}
+
+.iconWrapper {
+  font-size: 24px;
+  margin-right: 15px;
+  background: white;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+}
+
+.catTitle {
+  font-weight: 700;
+  color: var(--color-navy);
+  font-size: 16px;
+}

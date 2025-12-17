@@ -1,0 +1,151 @@
+.aboutSection {
+  padding: 100px 0;
+  background-color: #fff;
+  position: relative;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  padding: 0 20px;
+}
+
+/* Image Side Layout */
+.imageSide {
+  flex: 1;
+  position: relative;
+}
+
+.imageGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.smallImage1,
+.smallImage2 {
+  height: 200px;
+  background: #eee;
+  border-radius: 15px;
+}
+
+.largeImage {
+  grid-column: span 2;
+  height: 350px;
+  background: #ddd;
+  border-radius: 15px;
+  position: relative;
+}
+
+.experienceCircle {
+  position: absolute;
+  top: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--color-secondary); /* The Yellow color */
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 8px solid white;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.expNumber {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--color-navy);
+}
+
+.expText {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-navy);
+  padding: 0 10px;
+}
+
+/* Content Side Layout */
+.contentSide {
+  flex: 1;
+  text-align: left;
+}
+
+.badge {
+  background: #f0edff;
+  color: var(--color-purple);
+  padding: 6px 15px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.title {
+  font-size: 42px;
+  color: var(--color-navy);
+  margin: 20px 0;
+  line-height: 1.2;
+}
+
+.highlight {
+  position: relative;
+  z-index: 1;
+}
+
+/* The purple circle/swish behind "Skills" */
+.highlight::after {
+  content: "";
+  position: absolute;
+  width: 110%;
+  height: 110%;
+  left: -5%;
+  top: -5%;
+  border: 2px solid var(--color-purple);
+  border-radius: 50%;
+  z-index: -1;
+}
+
+.description {
+  color: var(--color-text-muted);
+  margin-bottom: 30px;
+  line-height: 1.7;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.featureItem h4 {
+  font-size: 14px;
+  color: var(--color-navy);
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.featureItem p {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+.loadMoreBtn {
+  background-color: var(--color-purple);
+  color: white;
+  border: none;
+  padding: 15px 35px;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

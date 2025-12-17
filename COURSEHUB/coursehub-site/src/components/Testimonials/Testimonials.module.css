@@ -1,0 +1,85 @@
+.section {
+  padding: 100px 0;
+  background-color: #fff;
+  text-align: center;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.header {
+  margin-bottom: 60px;
+}
+
+.badge {
+  background: #f0edff;
+  color: var(--color-purple);
+  padding: 6px 15px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 36px;
+  color: var(--color-navy);
+  margin-top: 20px;
+  font-weight: 800;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e0e6f0;
+  border-radius: 12px;
+  padding: 40px 30px;
+  text-align: left;
+  position: relative;
+  transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 10px 30px rgba(107, 90, 224, 0.1);
+}
+
+.quoteIcon {
+  font-size: 80px;
+  color: #e0e6f0;
+  line-height: 1;
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  font-family: serif;
+  opacity: 0.5;
+}
+
+.text {
+  font-size: 15px;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  margin-bottom: 25px;
+  position: relative;
+  z-index: 1;
+}
+
+.name {
+  font-size: 18px;
+  color: var(--color-navy);
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.authorTitle {
+  font-size: 14px;
+  color: var(--color-purple);
+  font-weight: 500;
+}

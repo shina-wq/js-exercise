@@ -1,0 +1,99 @@
+.blogSection {
+  padding: 100px 0;
+  background-color: #fff;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.blogHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 50px;
+  text-align: left;
+}
+
+.badge {
+  background: #f0edff;
+  color: var(--color-purple);
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.title {
+  font-size: 42px;
+  color: var(--color-navy);
+  margin-top: 15px;
+  font-weight: 800;
+}
+
+.allPostsBtn {
+  background-color: var(--color-purple);
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.card {
+  background: #f8faff;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  text-align: left;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.imgPlaceholder {
+  height: 220px;
+  background-color: #eee; /* Replace with your blog images */
+  width: 100%;
+}
+
+.cardBody {
+  padding: 25px;
+}
+
+.meta {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.cardBody h3 {
+  font-size: 20px;
+  color: var(--color-navy);
+  line-height: 1.4;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.readMore {
+  background: #eef0ff;
+  color: var(--color-purple);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 14px;
+}

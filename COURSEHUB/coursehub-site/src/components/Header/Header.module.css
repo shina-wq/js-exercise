@@ -1,0 +1,62 @@
+.headerWrapper {
+  width: 100%;
+}
+
+.topBar {
+  background-color: var(--color-navy);
+  color: #fff;
+  padding: 8px 0;
+  font-size: 13px;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.mainNav {
+  padding: 20px 0;
+  background: #fff;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--color-navy);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logoIcon {
+  color: var(--color-purple);
+}
+
+.navLinks {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  font-weight: 500;
+  color: var(--color-text-main);
+}
+
+.active {
+  color: var(--color-purple);
+}
+
+.createAccountBtn {
+  background-color: var(--color-purple);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
